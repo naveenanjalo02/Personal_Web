@@ -107,7 +107,7 @@ menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
 document.getElementById('year').textContent=new Date().getFullYear();
 const photo=document.getElementById('profilePhoto'),placeholder=document.getElementById('photoPlaceholder');
-if(photo.getAttribute('src')!=='PASTE_YOUR_IMAGE_LINK_HERE'){
+if(photo.getAttribute('src')!=='assets/naveen-profile.webp'){
  photo.addEventListener('load',()=>{photo.style.display='block';placeholder.style.display='none';});
  photo.addEventListener('error',()=>{photo.style.display='none';placeholder.style.display='grid';});
 }
